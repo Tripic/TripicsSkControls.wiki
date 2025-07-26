@@ -1,0 +1,4 @@
+# Welcome to the TripicsSkControls wiki! 
+
+This project was born whe i decided to use skia sharp to draw my applications instead of just using the basic .Net Maui.
+i quickly discovered that one issue with using custom drawing controls was timing issues with using  custom drawing to draw Data from a database or custom api. I solved this issue by incorporating a couple of flags in the base class that lets Skia Sharp know when it is safe to draw the content. So far i have only written a Card Controller and a list controller.  I plan to add several others as i have the time but have spent quite a bot of time reworking my list controller to be as flexible as i can make it 
